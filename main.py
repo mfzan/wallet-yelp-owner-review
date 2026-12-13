@@ -10,9 +10,9 @@ rehearsed as an emergency. The wallet was sat on for all of it.
 import os
 
 LINE = (
-    "★☆☆☆☆ He only opens me in public to look generous, then counts "
-    "my coins in the Uber home and whispers, 'We tell rent it was "
-    "an emergency.'"
+    "★☆☆☆☆ Sat on in his back pocket all day, opened only to buy "
+    "shots for strangers; in the Uber home he counts my coins and "
+    "whispers, 'We tell rent this was an emergency.'"
 )
 
 

@@ -6,7 +6,7 @@
 
 A worn-out wallet reviews the owner who keeps emptying it:
 
-> ★☆☆☆☆ He only opens me in public to look generous, then counts my coins in the Uber home and whispers, 'We tell rent it was an emergency.'
+> ★☆☆☆☆ Sat on in his back pocket all day, opened only to buy shots for strangers; in the Uber home he counts my coins and whispers, 'We tell rent this was an emergency.'
 
 Entered in [Your Wallet's One-Line Yelp Review of Your Spending](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd) on make.fun.
 
